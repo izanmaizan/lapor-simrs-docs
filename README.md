@@ -8,6 +8,8 @@
 | Peran saya | Desain dan pengembangan end-to-end: arsitektur, logika bisnis, integrasi database |
 | Status | Digantikan SIAP LAPOR v2; data lama dimigrasikan |
 
+![Halaman utama SIAP LAPOR](docs/lapor-simrs-1.webp)
+
 ## Fitur
 
 - Form laporan kendala perangkat, jaringan, dan aplikasi dari unit/ruangan.
